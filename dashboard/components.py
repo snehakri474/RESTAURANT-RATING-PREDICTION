@@ -162,7 +162,7 @@ def render_restaurant_input_form(
             listed_in_type = st.selectbox("Service Category", options=listed_types, index=0)
             chosen_model = st.selectbox(model_label, options=model_options, index=default_idx)
 
-        submitted = st.form_submit_button("Predict Restaurant Rating", use_container_width=True)
+        submitted = st.form_submit_button("Predict Restaurant Rating", width="stretch")
 
     payload = {
         "approx_cost": approx_cost,

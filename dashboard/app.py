@@ -120,7 +120,7 @@ if selected_page == PAGES[0]:
 
     left, right = st.columns([1.25, 1])
     with left:
-        st.plotly_chart(plot_rating_histogram_plotly(df), use_container_width=True)
+        st.plotly_chart(plot_rating_histogram_plotly(df), width="stretch")
     with right:
         st.markdown("#### Dataset & Leakage-Free Preprocessing Summary")
         st.write(
@@ -139,7 +139,7 @@ if selected_page == PAGES[0]:
             .reset_index()
         )
         cat_counts.columns = ["Category", "Restaurants"]
-        st.dataframe(cat_counts, use_container_width=True, hide_index=True)
+        st.dataframe(cat_counts, width="stretch", hide_index=True)
 
     st.markdown("#### End-to-End Machine Learning Workflow")
     workflow_df = pd.DataFrame(
@@ -153,7 +153,7 @@ if selected_page == PAGES[0]:
             {"Stage": "7. Model Performance", "Techniques": "Bias-Variance trade-off curve, Bagging, Boosting (AdaBoost/Gradient Boosting), Random Forest"},
         ]
     )
-    st.dataframe(workflow_df, use_container_width=True, hide_index=True)
+    st.dataframe(workflow_df, width="stretch", hide_index=True)
 
 
 # ===========================================================================
@@ -173,9 +173,9 @@ elif selected_page == PAGES[1]:
     with tab1:
         col1, col2 = st.columns(2)
         with col1:
-            st.plotly_chart(plot_rating_histogram_plotly(df), use_container_width=True)
+            st.plotly_chart(plot_rating_histogram_plotly(df), width="stretch")
         with col2:
-            st.plotly_chart(plot_rating_counts_plotly(df), use_container_width=True)
+            st.plotly_chart(plot_rating_counts_plotly(df), width="stretch")
 
         box_df = df.melt(
             id_vars="rating",
@@ -191,7 +191,7 @@ elif selected_page == PAGES[1]:
             title="Impact of Online Delivery & Table Booking on Aggregate Rating",
             labels={"rating": "Aggregate Rating"},
         )
-        st.plotly_chart(fig_box, use_container_width=True)
+        st.plotly_chart(fig_box, width="stretch")
 
     with tab2:
         col1, col2 = st.columns(2)
@@ -203,7 +203,7 @@ elif selected_page == PAGES[1]:
                     "Approximate Cost for Two vs. Aggregate Rating",
                     "Cost for Two (INR)",
                 ),
-                use_container_width=True,
+                width="stretch",
             )
         with col2:
             use_log = st.checkbox("Use log scale for Votes axis", value=True)
@@ -215,7 +215,7 @@ elif selected_page == PAGES[1]:
                     "Votes",
                     log_x=use_log,
                 ),
-                use_container_width=True,
+                width="stretch",
             )
 
     with tab3:
@@ -230,7 +230,7 @@ elif selected_page == PAGES[1]:
                     f"Top {top_n} Primary Cuisines (Count & Average Rating)",
                     "Primary Cuisine",
                 ),
-                use_container_width=True,
+                width="stretch",
             )
         with col2:
             st.plotly_chart(
@@ -241,15 +241,15 @@ elif selected_page == PAGES[1]:
                     f"Top {top_n} Bangalore City Zones (Count & Average Rating)",
                     "City Zone",
                 ),
-                use_container_width=True,
+                width="stretch",
             )
 
     with tab4:
         col1, col2 = st.columns(2)
         with col1:
-            st.plotly_chart(plot_correlation_heatmap_plotly(df), use_container_width=True)
+            st.plotly_chart(plot_correlation_heatmap_plotly(df), width="stretch")
         with col2:
-            st.plotly_chart(plot_missing_values_plotly(missing_df), use_container_width=True)
+            st.plotly_chart(plot_missing_values_plotly(missing_df), width="stretch")
 
 
 # ===========================================================================
@@ -316,7 +316,7 @@ elif selected_page == PAGES[2]:
         )
         st.plotly_chart(
             plot_actual_vs_predicted(reg_preds, pred_col_map[plot_model], plot_model),
-            use_container_width=True,
+            width="stretch",
         )
     with col2:
         melted_reg = reg_results.melt(
@@ -334,16 +334,16 @@ elif selected_page == PAGES[2]:
             orientation="h",
             title="Regression Model Metrics Comparison (MAE, MSE, RMSE, R²)",
         )
-        st.plotly_chart(fig_reg_bar, use_container_width=True)
+        st.plotly_chart(fig_reg_bar, width="stretch")
 
     with st.expander("View Full Regression Table & OLS Statistical Summary"):
-        st.dataframe(reg_results, use_container_width=True, hide_index=True)
+        st.dataframe(reg_results, width="stretch", hide_index=True)
         st.markdown(
             f"**OLS Diagnostics (Numeric Predictors, n={ols_stats['n_observations']:,}):** "
             f"R² = `{ols_stats['r_squared']}`, Adjusted R² = `{ols_stats['adj_r_squared']}`, "
             f"F-stat = `{ols_stats['f_statistic']}` (`p = {ols_stats['f_pvalue']:.2e}`), AIC = `{ols_stats['aic']}`"
         )
-        st.dataframe(ols_coef, use_container_width=True, hide_index=True)
+        st.dataframe(ols_coef, width="stretch", hide_index=True)
 
 
 # ===========================================================================
@@ -404,7 +404,7 @@ elif selected_page == PAGES[3]:
             )
             fig_prob.update_traces(texttemplate="%{text:.1f}%", textposition="outside")
             fig_prob.update_yaxes(range=[0, 108])
-            st.plotly_chart(fig_prob, use_container_width=True)
+            st.plotly_chart(fig_prob, width="stretch")
 
     st.divider()
     col1, col2 = st.columns([1, 1.2])
@@ -418,7 +418,7 @@ elif selected_page == PAGES[3]:
         )
         st.plotly_chart(
             plot_confusion_matrix_plotly(all_cms[cm_model], cm_model),
-            use_container_width=True,
+            width="stretch",
         )
     with col2:
         melted_clf = clf_results.melt(
@@ -437,9 +437,9 @@ elif selected_page == PAGES[3]:
             title="Classification Performance Comparison (Test Set)",
         )
         fig_clf_comp.update_xaxes(range=[0, 1.0])
-        st.plotly_chart(fig_clf_comp, use_container_width=True)
+        st.plotly_chart(fig_clf_comp, width="stretch")
 
-    st.dataframe(clf_results, use_container_width=True, hide_index=True)
+    st.dataframe(clf_results, width="stretch", hide_index=True)
 
 
 # ===========================================================================
@@ -470,7 +470,7 @@ elif selected_page == PAGES[4]:
             labels={"k": "Number of Clusters (K)", "inertia_wcss": "Within-Cluster Sum of Squares (Inertia)"},
         )
         fig_elbow.add_vline(x=4, line_dash="dash", line_color="#E74C3C", annotation_text="Selected K=4")
-        st.plotly_chart(fig_elbow, use_container_width=True)
+        st.plotly_chart(fig_elbow, width="stretch")
     with col2:
         sample_cluster = clustered_pca.sample(n=min(3000, len(clustered_pca)), random_state=42)
         fig_pca_cluster = px.scatter(
@@ -483,23 +483,23 @@ elif selected_page == PAGES[4]:
             title="2D PCA Visualization of K-Means Restaurant Clusters",
             labels={"cluster_label": "Business Cluster"},
         )
-        st.plotly_chart(fig_pca_cluster, use_container_width=True)
+        st.plotly_chart(fig_pca_cluster, width="stretch")
 
     st.markdown("#### Business Cluster Profiles & Interpretation")
-    st.dataframe(profiles_df, use_container_width=True, hide_index=True)
+    st.dataframe(profiles_df, width="stretch", hide_index=True)
 
     st.divider()
     col3, col4 = st.columns([1, 1.3])
     with col3:
         st.markdown("#### Hierarchical Linkage Comparison")
-        st.dataframe(linkage_df, use_container_width=True, hide_index=True)
+        st.dataframe(linkage_df, width="stretch", hide_index=True)
         st.caption(
             "Average and Centroid linkage achieved the highest cophenetic correlation (~0.836), preserving pairwise distances best."
         )
     with col4:
         dendro_path = OUTPUTS_DIR / "figures" / "06_hierarchical_dendrogram.png"
         if dendro_path.exists():
-            st.image(str(dendro_path), caption="Truncated Hierarchical Clustering Dendrogram", use_container_width=True)
+            st.image(str(dendro_path), caption="Truncated Hierarchical Clustering Dendrogram", width="stretch")
 
     st.divider()
     st.markdown("#### High-Dimensional Restaurant PCA (95 Encoded Features)")
@@ -514,7 +514,7 @@ elif selected_page == PAGES[4]:
             labels={"component": "Principal Component", "cumulative_variance_ratio": "Cumulative Variance Ratio"},
         )
         fig_scree.add_hline(y=0.90, line_dash="dash", line_color="#27AE60", annotation_text="90% Variance (29 PCs)")
-        st.plotly_chart(fig_scree, use_container_width=True)
+        st.plotly_chart(fig_scree, width="stretch")
     with col6:
         fig_pca_2d = px.scatter(
             pca_2d_df,
@@ -530,7 +530,7 @@ elif selected_page == PAGES[4]:
             hover_data=["city", "primary_cuisine", "approx_cost", "votes", "rating"],
             title="2D PCA Projection of Test Restaurants by Rating Category",
         )
-        st.plotly_chart(fig_pca_2d, use_container_width=True)
+        st.plotly_chart(fig_pca_2d, width="stretch")
 
 
 # ===========================================================================
@@ -574,7 +574,7 @@ elif selected_page == PAGES[5]:
             title="Top Frequently Occurring Multi-Cuisine Combinations",
             labels={"support": "Support (Proportion of Multi-Cuisine Restaurants)", "itemsets_str": "Cuisine Combination"},
         )
-        st.plotly_chart(fig_combos, use_container_width=True)
+        st.plotly_chart(fig_combos, width="stretch")
     with col2:
         if not filtered_rules.empty:
             fig_rules = px.scatter(
@@ -587,15 +587,15 @@ elif selected_page == PAGES[5]:
                 hover_data=["antecedents", "consequents"],
                 title=f"Association Rules: Support vs. Confidence (Sized by Lift, n={len(filtered_rules)})",
             )
-            st.plotly_chart(fig_rules, use_container_width=True)
+            st.plotly_chart(fig_rules, width="stretch")
         else:
             st.warning("No rules match the current filter thresholds. Try lowering Support, Confidence, or Lift.")
 
     st.markdown("#### Discovered Cross-Attribute Association Rules")
-    st.dataframe(filtered_rules.head(30), use_container_width=True, hide_index=True)
+    st.dataframe(filtered_rules.head(30), width="stretch", hide_index=True)
 
     with st.expander("View Pure Multi-Cuisine Association Rules (e.g., Chinese -> North Indian)"):
-        st.dataframe(cuisine_rules.head(20), use_container_width=True, hide_index=True)
+        st.dataframe(cuisine_rules.head(20), width="stretch", hide_index=True)
 
     st.info(
         "**Key Discovered Patterns:**\n"
@@ -652,8 +652,8 @@ elif selected_page == PAGES[6]:
                 title="Regression R² Comparison",
             )
             fig_r2.update_traces(texttemplate="%{text:.4f}", textposition="outside")
-            st.plotly_chart(fig_r2, use_container_width=True)
-            st.dataframe(reg_results, use_container_width=True, hide_index=True)
+            st.plotly_chart(fig_r2, width="stretch")
+            st.dataframe(reg_results, width="stretch", hide_index=True)
 
         with c2:
             st.markdown("#### All Classification Models (Ranked by F1 Score)")
@@ -668,8 +668,8 @@ elif selected_page == PAGES[6]:
                 title="Classification F1-Score Comparison",
             )
             fig_f1.update_traces(texttemplate="%{text:.4f}", textposition="outside")
-            st.plotly_chart(fig_f1, use_container_width=True)
-            st.dataframe(clf_results, use_container_width=True, hide_index=True)
+            st.plotly_chart(fig_f1, width="stretch")
+            st.dataframe(clf_results, width="stretch", hide_index=True)
 
     with tab_bv:
         c1, c2 = st.columns(2)
@@ -698,7 +698,7 @@ elif selected_page == PAGES[6]:
                 xaxis_title="Decision Tree max_depth",
                 yaxis_title="Classification Error (1 - Accuracy)",
             )
-            st.plotly_chart(fig_bv, use_container_width=True)
+            st.plotly_chart(fig_bv, width="stretch")
         with c2:
             fig_loss = px.line(
                 loss_df,
@@ -707,7 +707,7 @@ elif selected_page == PAGES[6]:
                 title="Feedforward MLP Training Loss Curves",
                 labels={"epoch": "Epoch", "value": "Training Loss", "variable": "Model"},
             )
-            st.plotly_chart(fig_loss, use_container_width=True)
+            st.plotly_chart(fig_loss, width="stretch")
 
         st.markdown(
             """
@@ -729,4 +729,4 @@ elif selected_page == PAGES[6]:
             title="Top 15 Feature Importances (Random Forest Regressor)",
             labels={"rf_regressor_importance": "Importance Score", "feature": "Feature"},
         )
-        st.plotly_chart(fig_fi, use_container_width=True)
+        st.plotly_chart(fig_fi, width="stretch")
