@@ -1,0 +1,2 @@
+Model,Train_Accuracy,Accuracy,Precision,Recall,F1_Score,Log_Loss,ROC_AUC
+"MLP Classifier (64, 32)",0.7026,0.6598,0.6652,0.6598,0.6597,0.7201,0.8094

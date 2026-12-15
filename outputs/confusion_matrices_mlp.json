@@ -1,0 +1,26 @@
+{
+  "classes": [
+    "Low Rated",
+    "Average Rated",
+    "Highly Rated"
+  ],
+  "matrices": {
+    "MLP Classifier (64, 32)": [
+      [
+        366,
+        258,
+        14
+      ],
+      [
+        171,
+        574,
+        85
+      ],
+      [
+        3,
+        116,
+        315
+      ]
+    ]
+  }
+}

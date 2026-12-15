@@ -1,0 +1,5 @@
+Model,Train_R2,MAE,MSE,RMSE,R2
+Bagging Regressor,0.6368,0.232,0.106,0.3256,0.4372
+AdaBoost Regressor,0.2738,0.3039,0.1396,0.3736,0.2591
+Gradient Boosting Regressor,0.5431,0.233,0.1037,0.322,0.4497
+Random Forest Regressor,0.6501,0.2322,0.1058,0.3252,0.4387

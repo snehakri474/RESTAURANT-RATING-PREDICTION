@@ -1,0 +1,263 @@
+itemsets_str,length,support
+Online Delivery: Yes,1,0.6107
+Price: Mid-Range (301-700),1,0.4667
+Rating: Average Rated,1,0.4366
+Cuisine: North Indian,1,0.4144
+Online Delivery: No,1,0.3893
+Type: Quick Bites,1,0.3816
+Price: Budget (<=300),1,0.3471
+Rating: Low Rated,1,0.3353
+"Online Delivery: Yes, Price: Mid-Range (301-700)",2,0.3171
+Cuisine: Chinese,1,0.3036
+"Online Delivery: Yes, Rating: Average Rated",2,0.2866
+"Cuisine: North Indian, Online Delivery: Yes",2,0.2547
+"Online Delivery: Yes, Type: Quick Bites",2,0.2382
+Type: Casual Dining,1,0.2379
+"Cuisine: Chinese, Cuisine: North Indian",2,0.2314
+Rating: Highly Rated,1,0.228
+"Price: Budget (<=300), Type: Quick Bites",2,0.2225
+"Cuisine: North Indian, Price: Mid-Range (301-700)",2,0.2199
+"Price: Mid-Range (301-700), Rating: Average Rated",2,0.2118
+"Online Delivery: Yes, Price: Budget (<=300)",2,0.2002
+"Cuisine: Chinese, Online Delivery: Yes",2,0.1906
+Price: Premium (>700),1,0.1862
+"Cuisine: North Indian, Rating: Average Rated",2,0.1852
+"Online Delivery: Yes, Rating: Low Rated",2,0.1798
+"Rating: Average Rated, Type: Quick Bites",2,0.1785
+Cuisine: South Indian,1,0.1744
+Cuisine: Fast Food,1,0.1724
+"Price: Mid-Range (301-700), Rating: Low Rated",2,0.1675
+"Cuisine: Chinese, Price: Mid-Range (301-700)",2,0.1654
+"Price: Budget (<=300), Rating: Average Rated",2,0.1641
+"Cuisine: North Indian, Type: Casual Dining",2,0.161
+"Cuisine: North Indian, Type: Quick Bites",2,0.1609
+"Cuisine: North Indian, Online Delivery: No",2,0.1598
+"Rating: Low Rated, Type: Quick Bites",2,0.1596
+"Online Delivery: No, Rating: Low Rated",2,0.1556
+"Price: Mid-Range (301-700), Type: Quick Bites",2,0.1546
+"Online Delivery: Yes, Price: Mid-Range (301-700), Rating: Average Rated",3,0.1519
+"Cuisine: North Indian, Rating: Low Rated",2,0.1514
+"Online Delivery: No, Rating: Average Rated",2,0.15
+"Online Delivery: No, Price: Mid-Range (301-700)",2,0.1496
+"Online Delivery: Yes, Type: Casual Dining",2,0.148
+"Online Delivery: No, Price: Budget (<=300)",2,0.1469
+"Cuisine: North Indian, Online Delivery: Yes, Price: Mid-Range (301-700)",3,0.1461
+"Online Delivery: Yes, Rating: Highly Rated",2,0.1443
+"Cuisine: Chinese, Cuisine: North Indian, Online Delivery: Yes",3,0.1435
+"Online Delivery: No, Type: Quick Bites",2,0.1434
+"Price: Budget (<=300), Rating: Low Rated",2,0.1414
+"Cuisine: Chinese, Rating: Average Rated",2,0.1385
+Cuisine: Biryani,1,0.1374
+"Cuisine: Chinese, Cuisine: North Indian, Price: Mid-Range (301-700)",3,0.1322
+"Cuisine: Chinese, Type: Casual Dining",2,0.1305
+"Cuisine: North Indian, Online Delivery: Yes, Rating: Average Rated",3,0.1255
+"Online Delivery: Yes, Price: Budget (<=300), Type: Quick Bites",3,0.1246
+"Price: Mid-Range (301-700), Type: Casual Dining",2,0.1238
+"Online Delivery: Yes, Rating: Average Rated, Type: Quick Bites",3,0.1222
+"Cuisine: Chinese, Type: Quick Bites",2,0.1205
+"Cuisine: Fast Food, Online Delivery: Yes",2,0.1179
+"Cuisine: Chinese, Rating: Low Rated",2,0.1171
+"Price: Premium (>700), Type: Casual Dining",2,0.1131
+"Cuisine: Chinese, Online Delivery: No",2,0.113
+"Online Delivery: Yes, Price: Mid-Range (301-700), Type: Quick Bites",3,0.1095
+"Cuisine: Chinese, Online Delivery: Yes, Price: Mid-Range (301-700)",3,0.1094
+"Cuisine: Chinese, Cuisine: North Indian, Rating: Average Rated",3,0.1086
+"Cuisine: North Indian, Online Delivery: Yes, Type: Quick Bites",3,0.1073
+Cuisine: Desserts,1,0.1047
+"Price: Budget (<=300), Rating: Average Rated, Type: Quick Bites",3,0.1042
+"Cuisine: Chinese, Cuisine: North Indian, Type: Casual Dining",3,0.1037
+"Cuisine: North Indian, Price: Mid-Range (301-700), Rating: Average Rated",3,0.1025
+"Online Delivery: Yes, Price: Budget (<=300), Rating: Average Rated",3,0.1022
+"Cuisine: South Indian, Type: Quick Bites",2,0.1022
+"Cuisine: Fast Food, Type: Quick Bites",2,0.1003
+"Price: Premium (>700), Rating: Highly Rated",2,0.099
+Table Booking: Yes,1,0.0987
+"Online Delivery: Yes, Price: Mid-Range (301-700), Rating: Low Rated",3,0.0982
+"Rating: Average Rated, Type: Casual Dining",2,0.0979
+"Online Delivery: No, Price: Budget (<=300), Type: Quick Bites",3,0.0978
+"Cuisine: North Indian, Price: Premium (>700)",2,0.0976
+"Cuisine: North Indian, Cuisine: South Indian",2,0.0974
+"Cuisine: North Indian, Price: Budget (<=300)",2,0.0969
+"Cuisine: Biryani, Online Delivery: Yes",2,0.0961
+"Cuisine: Chinese, Online Delivery: Yes, Rating: Average Rated",3,0.0961
+"Cuisine: North Indian, Online Delivery: Yes, Type: Casual Dining",3,0.096
+"Price: Budget (<=300), Rating: Low Rated, Type: Quick Bites",3,0.095
+"Online Delivery: Yes, Price: Premium (>700)",2,0.0934
+"Cuisine: North Indian, Price: Mid-Range (301-700), Rating: Low Rated",3,0.0932
+"Cuisine: South Indian, Online Delivery: Yes",2,0.0929
+Cuisine: Beverages,1,0.0929
+"Online Delivery: No, Price: Premium (>700)",2,0.0928
+"Cuisine: Chinese, Cuisine: North Indian, Rating: Low Rated",3,0.0922
+"Cuisine: Chinese, Cuisine: North Indian, Type: Quick Bites",3,0.0906
+"Cuisine: North Indian, Price: Mid-Range (301-700), Type: Casual Dining",3,0.0904
+"Online Delivery: No, Type: Casual Dining",2,0.0899
+Cuisine: Continental,1,0.088
+"Cuisine: Chinese, Cuisine: North Indian, Online Delivery: No",3,0.0879
+"Price: Mid-Range (301-700), Rating: Highly Rated",2,0.0874
+"Cuisine: Fast Food, Price: Mid-Range (301-700)",2,0.0851
+"Price: Premium (>700), Table Booking: Yes",2,0.0851
+"Cuisine: Biryani, Price: Mid-Range (301-700)",2,0.085
+"Cuisine: Chinese, Online Delivery: Yes, Type: Casual Dining",3,0.0843
+"Online Delivery: Yes, Rating: Low Rated, Type: Quick Bites",3,0.0841
+"Cuisine: South Indian, Rating: Average Rated",2,0.0838
+"Online Delivery: No, Rating: Highly Rated",2,0.0837
+"Cuisine: South Indian, Price: Budget (<=300)",2,0.083
+"Cuisine: North Indian, Online Delivery: Yes, Rating: Low Rated",3,0.0817
+"Cuisine: Fast Food, Rating: Average Rated",2,0.0816
+"Cuisine: South Indian, Online Delivery: No",2,0.0815
+"Cuisine: Biryani, Cuisine: North Indian",2,0.081
+"Cuisine: North Indian, Price: Budget (<=300), Type: Quick Bites",3,0.0802
+"Cuisine: North Indian, Price: Mid-Range (301-700), Type: Quick Bites",3,0.0797
+"Online Delivery: Yes, Price: Mid-Range (301-700), Type: Casual Dining",3,0.0795
+"Rating: Highly Rated, Type: Casual Dining",2,0.0793
+"Cuisine: Chinese, Cuisine: South Indian",2,0.0791
+"Cuisine: Chinese, Price: Mid-Range (301-700), Rating: Average Rated",3,0.0786
+"Cuisine: Chinese, Price: Mid-Range (301-700), Type: Casual Dining",3,0.0782
+"Cuisine: North Indian, Rating: Highly Rated",2,0.0778
+"Cuisine: Chinese, Online Delivery: Yes, Type: Quick Bites",3,0.0772
+"Cuisine: North Indian, Rating: Average Rated, Type: Quick Bites",3,0.0762
+"Online Delivery: No, Rating: Low Rated, Type: Quick Bites",3,0.0754
+"Cuisine: North Indian, Online Delivery: No, Price: Mid-Range (301-700)",3,0.0738
+"Cuisine: South Indian, Price: Budget (<=300), Type: Quick Bites",3,0.0736
+"Cuisine: North Indian, Rating: Average Rated, Type: Casual Dining",3,0.0731
+"Rating: Highly Rated, Table Booking: Yes",2,0.0729
+"Cuisine: Fast Food, Price: Budget (<=300)",2,0.0727
+"Price: Mid-Range (301-700), Rating: Average Rated, Type: Quick Bites",3,0.0722
+"Online Delivery: No, Price: Budget (<=300), Rating: Low Rated",3,0.0718
+Cuisine: Cafe,1,0.0711
+"Cuisine: Beverages, Online Delivery: Yes",2,0.071
+"Cuisine: Chinese, Price: Mid-Range (301-700), Rating: Low Rated",3,0.071
+"Cuisine: North Indian, Rating: Low Rated, Type: Quick Bites",3,0.0707
+"Cuisine: South Indian, Price: Mid-Range (301-700)",2,0.0705
+"Cuisine: Fast Food, Online Delivery: Yes, Type: Quick Bites",3,0.0699
+"Cuisine: North Indian, Price: Premium (>700), Type: Casual Dining",3,0.0697
+"Cuisine: Chinese, Price: Budget (<=300)",2,0.0696
+"Cuisine: North Indian, Online Delivery: No, Rating: Low Rated",3,0.0696
+"Online Delivery: Yes, Price: Budget (<=300), Rating: Low Rated",3,0.0695
+"Online Delivery: No, Price: Mid-Range (301-700), Rating: Low Rated",3,0.0692
+"Cuisine: Chinese, Price: Premium (>700)",2,0.0686
+"Cuisine: Chinese, Cuisine: North Indian, Cuisine: South Indian",3,0.0683
+"Online Delivery: Yes, Price: Premium (>700), Type: Casual Dining",3,0.0679
+"Cuisine: Desserts, Online Delivery: Yes",2,0.0673
+"Online Delivery: Yes, Price: Mid-Range (301-700), Rating: Highly Rated",3,0.067
+"Price: Premium (>700), Rating: Highly Rated, Table Booking: Yes",3,0.0655
+"Cuisine: North Indian, Online Delivery: No, Type: Casual Dining",3,0.065
+"Online Delivery: Yes, Rating: Average Rated, Type: Casual Dining",3,0.0649
+Cuisine: Street Food,1,0.0643
+"Cuisine: South Indian, Rating: Low Rated",2,0.0641
+"Cuisine: Chinese, Online Delivery: Yes, Rating: Low Rated",3,0.0634
+"Cuisine: Biryani, Online Delivery: Yes, Price: Mid-Range (301-700)",3,0.0631
+"Price: Mid-Range (301-700), Rating: Low Rated, Type: Quick Bites",3,0.0629
+"Cuisine: Fast Food, Online Delivery: Yes, Price: Mid-Range (301-700)",3,0.0629
+"Cuisine: Fast Food, Rating: Low Rated",2,0.0629
+"Cuisine: North Indian, Online Delivery: Yes, Price: Budget (<=300)",3,0.0623
+"Online Delivery: No, Price: Budget (<=300), Rating: Average Rated",3,0.0618
+"Cuisine: Chinese, Rating: Average Rated, Type: Casual Dining",3,0.0617
+"Cuisine: Biryani, Cuisine: North Indian, Online Delivery: Yes",3,0.0616
+"Rating: Low Rated, Type: Casual Dining",2,0.0607
+"Price: Premium (>700), Rating: Average Rated",2,0.0607
+"Cuisine: Biryani, Type: Quick Bites",2,0.0606
+"Cuisine: Chinese, Price: Budget (<=300), Type: Quick Bites",3,0.0606
+"Table Booking: Yes, Type: Casual Dining",2,0.0606
+Type: Cafe,1,0.0602
+"Online Delivery: No, Price: Mid-Range (301-700), Rating: Average Rated",3,0.06
+"Cuisine: Cafe, Type: Cafe",2,0.0599
+"Cuisine: North Indian, Online Delivery: No, Rating: Average Rated",3,0.0597
+"Cuisine: Chinese, Price: Mid-Range (301-700), Type: Quick Bites",3,0.0597
+"Price: Mid-Range (301-700), Rating: Average Rated, Type: Casual Dining",3,0.0596
+"Cuisine: Biryani, Rating: Low Rated",2,0.0589
+"Price: Premium (>700), Rating: Highly Rated, Type: Casual Dining",3,0.0589
+"Cuisine: Biryani, Rating: Average Rated",2,0.0588
+"Cuisine: Fast Food, Online Delivery: Yes, Rating: Average Rated",3,0.0586
+"Cuisine: Biryani, Cuisine: North Indian, Price: Mid-Range (301-700)",3,0.0583
+Type: Delivery,1,0.0576
+"Cuisine: Chinese, Rating: Low Rated, Type: Quick Bites",3,0.0566
+"Online Delivery: No, Rating: Average Rated, Type: Quick Bites",3,0.0563
+Type: Dessert Parlor,1,0.0562
+"Cuisine: Continental, Price: Premium (>700)",2,0.0561
+"Cuisine: Chinese, Online Delivery: No, Price: Mid-Range (301-700)",3,0.056
+"Cuisine: Desserts, Price: Mid-Range (301-700)",2,0.0555
+"Cuisine: North Indian, Table Booking: Yes",2,0.0553
+"Cuisine: Chinese, Rating: Average Rated, Type: Quick Bites",3,0.055
+"Cuisine: Fast Food, Online Delivery: No",2,0.0545
+"Cuisine: South Indian, Online Delivery: Yes, Type: Quick Bites",3,0.0543
+Cuisine: Italian,1,0.0543
+"Cuisine: North Indian, Cuisine: South Indian, Online Delivery: Yes",3,0.0543
+"Cuisine: Chinese, Online Delivery: No, Rating: Low Rated",3,0.0536
+"Cuisine: North Indian, Online Delivery: No, Type: Quick Bites",3,0.0536
+Cuisine: Bakery,1,0.0526
+"Online Delivery: Yes, Table Booking: Yes",2,0.0515
+"Cuisine: Chinese, Price: Premium (>700), Type: Casual Dining",3,0.0515
+"Price: Premium (>700), Table Booking: Yes, Type: Casual Dining",3,0.0514
+"Cuisine: North Indian, Online Delivery: No, Price: Premium (>700)",3,0.0513
+"Cuisine: South Indian, Type: Casual Dining",2,0.0513
+"Cuisine: Biryani, Cuisine: Chinese",2,0.0512
+"Online Delivery: Yes, Rating: Highly Rated, Type: Casual Dining",3,0.0512
+"Cuisine: Chinese, Cuisine: North Indian, Price: Premium (>700)",3,0.051
+"Cuisine: South Indian, Rating: Average Rated, Type: Quick Bites",3,0.0505
+"Cuisine: Fast Food, Price: Budget (<=300), Type: Quick Bites",3,0.0504
+"Online Delivery: No, Price: Premium (>700), Rating: Highly Rated",3,0.0501
+"Cuisine: South Indian, Online Delivery: Yes, Rating: Average Rated",3,0.0496
+"Cuisine: Fast Food, Rating: Average Rated, Type: Quick Bites",3,0.0495
+Type: Takeaway,1,0.049
+"Online Delivery: Yes, Price: Premium (>700), Rating: Highly Rated",3,0.0489
+"Cuisine: North Indian, Cuisine: South Indian, Price: Mid-Range (301-700)",3,0.0486
+"Cuisine: North Indian, Cuisine: South Indian, Rating: Average Rated",3,0.0482
+"Cuisine: Chinese, Cuisine: North Indian, Price: Budget (<=300)",3,0.0482
+"Cuisine: Chinese, Rating: Highly Rated",2,0.048
+"Cuisine: South Indian, Online Delivery: No, Type: Quick Bites",3,0.048
+"Cuisine: North Indian, Price: Premium (>700), Table Booking: Yes",3,0.0478
+"Cuisine: North Indian, Online Delivery: Yes, Rating: Highly Rated",3,0.0474
+"Cuisine: Fast Food, Price: Mid-Range (301-700), Type: Quick Bites",3,0.0473
+"Cuisine: Desserts, Rating: Average Rated",2,0.0471
+"Online Delivery: No, Table Booking: Yes",2,0.0471
+"Cuisine: North Indian, Rating: Low Rated, Type: Casual Dining",3,0.0467
+"Cuisine: Chinese, Online Delivery: No, Type: Casual Dining",3,0.0463
+"Cuisine: North Indian, Online Delivery: Yes, Price: Premium (>700)",3,0.0463
+"Cuisine: Chinese, Cuisine: South Indian, Online Delivery: Yes",3,0.046
+"Cuisine: Desserts, Type: Dessert Parlor",2,0.0459
+"Cuisine: North Indian, Price: Budget (<=300), Rating: Average Rated",3,0.0458
+"Cuisine: Continental, Online Delivery: No",2,0.0458
+"Cuisine: Cafe, Price: Mid-Range (301-700)",2,0.0457
+"Cuisine: North Indian, Price: Premium (>700), Rating: Highly Rated",3,0.0455
+"Cuisine: Biryani, Online Delivery: Yes, Rating: Average Rated",3,0.0454
+"Online Delivery: No, Price: Mid-Range (301-700), Type: Quick Bites",3,0.0451
+"Online Delivery: No, Price: Premium (>700), Type: Casual Dining",3,0.0451
+"Cuisine: Biryani, Type: Casual Dining",2,0.045
+"Cuisine: Fast Food, Online Delivery: Yes, Price: Budget (<=300)",3,0.0448
+"Online Delivery: No, Price: Premium (>700), Table Booking: Yes",3,0.0448
+"Cuisine: Beverages, Price: Mid-Range (301-700)",2,0.0445
+"Price: Mid-Range (301-700), Type: Delivery",2,0.0443
+"Online Delivery: No, Price: Mid-Range (301-700), Type: Casual Dining",3,0.0443
+"Online Delivery: Yes, Type: Delivery",2,0.0442
+"Cuisine: Beverages, Rating: Average Rated",2,0.0442
+"Cuisine: Street Food, Price: Budget (<=300)",2,0.0439
+"Cuisine: Chinese, Online Delivery: Yes, Price: Budget (<=300)",3,0.0439
+"Price: Mid-Range (301-700), Rating: Low Rated, Type: Casual Dining",3,0.0439
+"Rating: Highly Rated, Table Booking: Yes, Type: Casual Dining",3,0.0435
+"Rating: Highly Rated, Type: Quick Bites",2,0.0435
+"Cuisine: Biryani, Cuisine: Chinese, Cuisine: North Indian",3,0.0435
+"Cuisine: Chinese, Online Delivery: No, Type: Quick Bites",3,0.0433
+"Cuisine: North Indian, Cuisine: South Indian, Online Delivery: No",3,0.0431
+"Cuisine: North Indian, Price: Budget (<=300), Rating: Low Rated",3,0.0431
+"Cuisine: Cafe, Online Delivery: Yes",2,0.0431
+"Cuisine: Continental, Cuisine: North Indian",2,0.043
+"Cuisine: North Indian, Cuisine: South Indian, Type: Quick Bites",3,0.0425
+"Cuisine: Chinese, Online Delivery: No, Rating: Average Rated",3,0.0424
+"Cuisine: North Indian, Cuisine: South Indian, Type: Casual Dining",3,0.0424
+"Cuisine: Continental, Online Delivery: Yes",2,0.0423
+"Cuisine: Continental, Rating: Highly Rated",2,0.0423
+Cuisine: Pizza,1,0.0423
+"Cuisine: South Indian, Online Delivery: Yes, Price: Mid-Range (301-700)",3,0.0422
+"Cuisine: South Indian, Online Delivery: Yes, Price: Budget (<=300)",3,0.0422
+"Price: Budget (<=300), Rating: Highly Rated",2,0.0417
+"Cuisine: Beverages, Price: Budget (<=300)",2,0.0414
+Cuisine: Andhra,1,0.0412
+"Cuisine: North Indian, Rating: Highly Rated, Type: Casual Dining",3,0.0412
+"Cuisine: Biryani, Online Delivery: No",2,0.0412
+"Cuisine: Chinese, Cuisine: South Indian, Price: Mid-Range (301-700)",3,0.0408
+"Cuisine: South Indian, Online Delivery: No, Price: Budget (<=300)",3,0.0408
+"Cuisine: Desserts, Price: Budget (<=300)",2,0.0407
+"Cuisine: Chinese, Rating: Low Rated, Type: Casual Dining",3,0.0404
+"Online Delivery: Yes, Price: Premium (>700), Table Booking: Yes",3,0.0403
+"Cuisine: South Indian, Price: Budget (<=300), Rating: Average Rated",3,0.0401

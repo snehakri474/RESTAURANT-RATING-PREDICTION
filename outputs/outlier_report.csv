@@ -1,0 +1,4 @@
+feature,q1,median,q3,iqr,lower_bound,upper_bound,outlier_count,outlier_pct,min_value,max_value
+approx_cost,300.0,400.0,600.0,300.0,-150.0,1050.0,774,8.17,40.0,6000.0
+votes,16.0,53.0,189.0,173.0,-243.5,448.5,1174,12.35,0.0,16832.0
+rating,3.3,3.7,3.9,0.6,2.4,4.8,35,0.37,1.8,4.9

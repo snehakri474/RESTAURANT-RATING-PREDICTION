@@ -1,0 +1,5 @@
+Model,Train_Accuracy,Accuracy,Precision,Recall,F1_Score,Log_Loss,ROC_AUC
+Support Vector Machine (SVM),0.7319,0.6714,0.6862,0.6714,0.6704,0.7119,0.8128
+K-Nearest Neighbors (KNN),0.9996,0.6283,0.6356,0.6283,0.6292,1.033,0.783
+Decision Tree,0.6878,0.6304,0.6563,0.6304,0.6273,1.1994,0.7754
+Naive Bayes (GaussianNB),0.5034,0.4911,0.5105,0.4911,0.4561,7.2441,0.6826

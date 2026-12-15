@@ -1,0 +1,9 @@
+feature,coefficient,std_err,t_stat,p_value
+const,3.007096,0.019052,157.8353,0.0
+approx_cost,2e-05,1.2e-05,1.6105,0.107341
+votes,2.5e-05,7e-06,3.4574,0.000549
+log_votes,0.136509,0.003406,40.0782,0.0
+cuisine_count,-0.020443,0.003399,-6.014,0.0
+rest_type_count,0.062133,0.01162,5.347,0.0
+online_order_bin,8e-05,0.008505,0.0094,0.99249
+book_table_bin,0.197999,0.01719,11.5182,0.0

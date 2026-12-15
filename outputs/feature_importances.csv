@@ -1,0 +1,96 @@
+feature,rf_regressor_importance,rf_classifier_importance
+log_votes,0.33107,0.29391
+votes,0.30205,0.30872
+approx_cost,0.08375,0.07404
+cuisine_count,0.03388,0.02118
+primary_cuisine_North Indian,0.02107,0.00915
+book_table_bin,0.02009,0.05459
+primary_rest_type_Dessert Parlor,0.01749,0.00819
+online_order_bin,0.01432,0.01497
+listed_in_type_Delivery,0.00977,0.01773
+primary_rest_type_Quick Bites,0.00961,0.01584
+primary_rest_type_Casual Dining,0.00952,0.00892
+city_Bannerghatta Road,0.00719,0.00464
+listed_in_type_Dine-out,0.00661,0.00662
+primary_cuisine_Desserts,0.00651,0.00699
+rest_type_count,0.00643,0.0072
+primary_cuisine_Biryani,0.00595,0.00702
+city_Marathahalli,0.00594,0.00263
+primary_cuisine_Pizza,0.00501,0.00316
+city_Electronic City,0.00452,0.00301
+primary_rest_type_Cafe,0.00422,0.00432
+city_Brookefield,0.00411,0.00346
+listed_in_type_Desserts,0.00409,0.004
+primary_rest_type_Delivery,0.00403,0.0028
+city_HSR,0.00379,0.00166
+primary_cuisine_Andhra,0.00371,0.00223
+primary_cuisine_Chinese,0.00328,0.0024
+primary_cuisine_Fast Food,0.00316,0.00184
+primary_cuisine_Beverages,0.00314,0.00198
+city_Whitefield,0.00291,0.00243
+primary_cuisine_infrequent_sklearn,0.00264,0.00341
+primary_cuisine_South Indian,0.00262,0.00384
+primary_cuisine_Cafe,0.00258,0.004
+primary_cuisine_Mexican,0.00247,0.0026
+city_Indiranagar,0.00234,0.00149
+city_BTM,0.00227,0.00369
+primary_rest_type_Food Court,0.00218,0.00151
+city_Old Airport Road,0.0019,0.00277
+city_Sarjapur Road,0.00186,0.0019
+primary_cuisine_Bakery,0.00183,0.00199
+city_Malleshwaram,0.00182,0.00207
+primary_rest_type_Beverage Shop,0.0018,0.00279
+primary_cuisine_Arabian,0.00165,0.00065
+city_Brigade Road,0.00163,0.00185
+city_Koramangala 7th Block,0.00155,0.00678
+city_Banashankari,0.00153,0.00167
+primary_rest_type_Takeaway,0.00151,0.00186
+city_Rajajinagar,0.00148,0.00202
+primary_cuisine_Italian,0.00148,0.00127
+listed_in_type_Cafes,0.00135,0.00163
+city_Residency Road,0.00131,0.00811
+city_MG Road,0.00126,0.00132
+city_Koramangala 4th Block,0.00123,0.00226
+city_Bellandur,0.00121,0.00166
+city_Kalyan Nagar,0.00117,0.00135
+primary_rest_type_Unknown,0.00104,0.00056
+primary_cuisine_Kerala,0.00096,0.00089
+primary_rest_type_Lounge,0.00095,0.00133
+city_New BEL Road,0.00092,0.00103
+primary_cuisine_Burger,0.00086,0.0009
+city_Jayanagar,0.00085,0.00339
+primary_cuisine_Ice Cream,0.00084,0.00256
+primary_rest_type_Bakery,0.00083,0.00134
+city_Koramangala 6th Block,0.00083,0.0011
+primary_cuisine_Mithai,0.00078,0.0014
+primary_cuisine_Bengali,0.00076,0.00034
+city_Kammanahalli,0.00071,0.00259
+listed_in_type_Buffet,0.00068,0.00144
+primary_cuisine_Street Food,0.00066,0.00077
+primary_cuisine_Mughlai,0.0006,0.00012
+primary_cuisine_Continental,0.00053,0.00217
+city_Koramangala 5th Block,0.00052,0.0014
+city_Frazer Town,0.00048,0.00085
+city_Basavanagudi,0.0004,0.00143
+listed_in_type_Drinks & nightlife,0.00039,0.00092
+city_JP Nagar,0.00037,0.00112
+primary_rest_type_Bar,0.00034,0.00102
+primary_cuisine_Healthy Food,0.00029,0.0003
+primary_rest_type_Sweet Shop,0.00027,0.0009
+city_Church Street,0.00026,0.0002
+city_Lavelle Road,0.00026,0.00137
+primary_cuisine_Juices,0.00024,0.00036
+primary_rest_type_Pub,0.00023,0.00122
+primary_cuisine_Asian,0.00023,0.00068
+primary_cuisine_Finger Food,0.00023,0.00048
+primary_cuisine_Tibetan,0.00018,0.00025
+primary_rest_type_Fine Dining,0.00014,0.00284
+primary_cuisine_Seafood,8e-05,0.00024
+primary_cuisine_Rolls,7e-05,5e-05
+primary_rest_type_Kiosk,7e-05,0.00012
+primary_rest_type_infrequent_sklearn,7e-05,0.00021
+primary_cuisine_American,5e-05,0.00123
+primary_cuisine_Mangalorean,4e-05,0.0001
+primary_rest_type_Mess,3e-05,0.00037
+primary_cuisine_European,3e-05,0.00027
+listed_in_type_infrequent_sklearn,2e-05,4e-05

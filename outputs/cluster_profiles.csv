@@ -1,0 +1,5 @@
+cluster,restaurant_count,avg_cost,avg_votes,avg_rating,avg_cuisines,online_delivery_pct,table_booking_pct,top_cuisine,cluster_label
+0,2584,545.62,411.44,3.96,2.88,83.63,0.0,North Indian,Popular High-Engagement Favorites
+1,951,1334.86,1021.21,4.12,3.25,51.1,98.11,North Indian,Premium Fine Dining & Table-Booking
+2,3159,387.6,49.75,3.39,2.11,100.0,0.13,North Indian,Budget Online-Delivery Spots
+3,2813,420.8,37.67,3.42,2.05,0.0,0.04,North Indian,Local Walk-In / Offline Eateries

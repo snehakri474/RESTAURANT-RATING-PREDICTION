@@ -1,0 +1,25 @@
+itemsets_str,length,support
+"Chinese, North Indian",2,0.3373
+"North Indian, South Indian",2,0.142
+"Biryani, North Indian",2,0.118
+"Chinese, South Indian",2,0.1153
+"Chinese, North Indian, South Indian",3,0.0995
+"Biryani, Chinese",2,0.0747
+"Biryani, Chinese, North Indian",3,0.0635
+"Continental, North Indian",2,0.0627
+"Fast Food, North Indian",2,0.0521
+"Bakery, Desserts",2,0.0442
+"Beverages, Fast Food",2,0.0435
+"Chinese, Continental",2,0.0434
+"Mughlai, North Indian",2,0.042
+"Desserts, Ice Cream",2,0.0397
+"North Indian, Street Food",2,0.0388
+"Andhra, North Indian",2,0.0374
+"Chinese, Fast Food",2,0.0362
+"Beverages, Desserts",2,0.0359
+"Biryani, South Indian",2,0.0348
+"Andhra, Biryani",2,0.033
+"Chinese, Continental, North Indian",3,0.032
+"North Indian, Seafood",2,0.0316
+"Burger, Fast Food",2,0.0311
+"Chinese, Seafood",2,0.031

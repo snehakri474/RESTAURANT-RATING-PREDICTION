@@ -1,0 +1,35 @@
+{
+  "raw_rows": 51717,
+  "raw_columns": 17,
+  "exact_row_duplicates_excl_url": 40,
+  "unrated_new_count": 2208,
+  "unrated_dash_count": 69,
+  "unrated_nan_count": 7775,
+  "unique_restaurants_total": 12499,
+  "duplicates_removed_name_address": 39218,
+  "rated_unique_restaurants": 9507,
+  "train_samples": 7605,
+  "test_samples": 1902,
+  "encoded_feature_count": 95,
+  "class_distribution": {
+    "Average Rated": 4151,
+    "Low Rated": 3188,
+    "Highly Rated": 2168
+  },
+  "rating_summary": {
+    "mean": 3.6264,
+    "median": 3.7,
+    "std": 0.4307,
+    "min": 1.8,
+    "max": 4.9
+  },
+  "train_numeric_correlations_with_rating": {
+    "log_votes": 0.5847,
+    "votes": 0.3919,
+    "book_table_bin": 0.3749,
+    "approx_cost": 0.3303,
+    "cuisine_count": 0.1406,
+    "rest_type_count": 0.1066,
+    "online_order_bin": 0.075
+  }
+}

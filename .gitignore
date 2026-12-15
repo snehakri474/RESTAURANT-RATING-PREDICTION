@@ -1,0 +1,20 @@
+# Byte-compiled / Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Raw dataset exceeds GitHub's 100 MB file limit (~547 MB)
+# Cleaned dataset (outputs/cleaned_restaurants.csv) and all trained models/outputs are included
+dataset/restaurant_data.csv
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,18 @@
+Model,Train_R2,MAE,MSE,RMSE,R2,Task,Train_Accuracy,Accuracy,Precision,Recall,F1_Score,Log_Loss,ROC_AUC
+Gradient Boosting Regressor,0.5431,0.233,0.1037,0.322,0.4497,Regression,,,,,,,
+Random Forest Regressor,0.6501,0.2322,0.1058,0.3252,0.4387,Regression,,,,,,,
+Bagging Regressor,0.6368,0.232,0.106,0.3256,0.4372,Regression,,,,,,,
+Polynomial Regression (Degree 2),0.4463,0.2403,0.1085,0.3293,0.4244,Regression,,,,,,,
+Multiple Linear Regression,0.44,0.2401,0.1091,0.3303,0.4209,Regression,,,,,,,
+"MLP Regressor (64, 32)",0.5394,0.246,0.1123,0.3351,0.4039,Regression,,,,,,,
+Simple Linear Regression (log_votes),0.3418,0.2524,0.1242,0.3525,0.3406,Regression,,,,,,,
+AdaBoost Regressor,0.2738,0.3039,0.1396,0.3736,0.2591,Regression,,,,,,,
+Gradient Boosting Classifier,,,,,,Classification,0.7034,0.6751,0.6972,0.6751,0.6713,0.7002,0.8194
+Support Vector Machine (SVM),,,,,,Classification,0.7319,0.6714,0.6862,0.6714,0.6704,0.7119,0.8128
+Random Forest Classifier,,,,,,Classification,0.7003,0.6772,0.7166,0.6772,0.6694,0.7223,0.8175
+Bagging Classifier,,,,,,Classification,0.7821,0.6667,0.6974,0.6667,0.6609,0.7166,0.8089
+"MLP Classifier (64, 32)",,,,,,Classification,0.7026,0.6598,0.6652,0.6598,0.6597,0.7201,0.8094
+AdaBoost Classifier,,,,,,Classification,0.6681,0.6509,0.6736,0.6509,0.6479,1.0174,0.7928
+K-Nearest Neighbors (KNN),,,,,,Classification,0.9996,0.6283,0.6356,0.6283,0.6292,1.033,0.783
+Decision Tree,,,,,,Classification,0.6878,0.6304,0.6563,0.6304,0.6273,1.1994,0.7754
+Naive Bayes (GaussianNB),,,,,,Classification,0.5034,0.4911,0.5105,0.4911,0.4561,7.2441,0.6826

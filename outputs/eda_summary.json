@@ -1,0 +1,166 @@
+{
+  "total_rated_restaurants": 9507,
+  "mean_rating": 3.626,
+  "median_rating": 3.7,
+  "unique_primary_cuisines": 87,
+  "unique_cities": 30,
+  "mean_cost_for_two": 535.13,
+  "median_cost_for_two": 400.0,
+  "top_10_cuisines": [
+    {
+      "primary_cuisine": "North Indian",
+      "restaurant_count": 2287,
+      "avg_rating": 3.544,
+      "avg_cost": 586.38
+    },
+    {
+      "primary_cuisine": "South Indian",
+      "restaurant_count": 994,
+      "avg_rating": 3.573,
+      "avg_cost": 333.53
+    },
+    {
+      "primary_cuisine": "Biryani",
+      "restaurant_count": 570,
+      "avg_rating": 3.484,
+      "avg_cost": 441.842
+    },
+    {
+      "primary_cuisine": "Cafe",
+      "restaurant_count": 565,
+      "avg_rating": 3.771,
+      "avg_cost": 625.133
+    },
+    {
+      "primary_cuisine": "Chinese",
+      "restaurant_count": 548,
+      "avg_rating": 3.582,
+      "avg_cost": 594.708
+    },
+    {
+      "primary_cuisine": "Fast Food",
+      "restaurant_count": 524,
+      "avg_rating": 3.502,
+      "avg_cost": 314.885
+    },
+    {
+      "primary_cuisine": "Bakery",
+      "restaurant_count": 403,
+      "avg_rating": 3.595,
+      "avg_cost": 393.797
+    },
+    {
+      "primary_cuisine": "Desserts",
+      "restaurant_count": 363,
+      "avg_rating": 3.823,
+      "avg_cost": 383.609
+    },
+    {
+      "primary_cuisine": "Continental",
+      "restaurant_count": 293,
+      "avg_rating": 3.883,
+      "avg_cost": 1079.01
+    },
+    {
+      "primary_cuisine": "Beverages",
+      "restaurant_count": 264,
+      "avg_rating": 3.658,
+      "avg_cost": 278.409
+    }
+  ],
+  "top_10_cities": [
+    {
+      "city": "BTM",
+      "restaurant_count": 705,
+      "avg_rating": 3.569,
+      "avg_cost": 404.993
+    },
+    {
+      "city": "Whitefield",
+      "restaurant_count": 582,
+      "avg_rating": 3.654,
+      "avg_cost": 640.206
+    },
+    {
+      "city": "Marathahalli",
+      "restaurant_count": 505,
+      "avg_rating": 3.575,
+      "avg_cost": 517.426
+    },
+    {
+      "city": "Bannerghatta Road",
+      "restaurant_count": 482,
+      "avg_rating": 3.43,
+      "avg_cost": 415.311
+    },
+    {
+      "city": "Electronic City",
+      "restaurant_count": 459,
+      "avg_rating": 3.472,
+      "avg_cost": 522.767
+    },
+    {
+      "city": "Old Airport Road",
+      "restaurant_count": 416,
+      "avg_rating": 3.806,
+      "avg_cost": 712.62
+    },
+    {
+      "city": "Sarjapur Road",
+      "restaurant_count": 411,
+      "avg_rating": 3.657,
+      "avg_cost": 550.73
+    },
+    {
+      "city": "Malleshwaram",
+      "restaurant_count": 406,
+      "avg_rating": 3.595,
+      "avg_cost": 527.956
+    },
+    {
+      "city": "Jayanagar",
+      "restaurant_count": 381,
+      "avg_rating": 3.775,
+      "avg_cost": 516.798
+    },
+    {
+      "city": "Kalyan Nagar",
+      "restaurant_count": 354,
+      "avg_rating": 3.501,
+      "avg_cost": 434.322
+    }
+  ],
+  "online_order_impact": {
+    "No": {
+      "count": 3701,
+      "mean": 3.59,
+      "median": 3.6
+    },
+    "Yes": {
+      "count": 5806,
+      "mean": 3.649,
+      "median": 3.7
+    }
+  },
+  "book_table_impact": {
+    "No": {
+      "count": 8569,
+      "mean": 3.573,
+      "median": 3.6
+    },
+    "Yes": {
+      "count": 938,
+      "mean": 4.113,
+      "median": 4.1
+    }
+  },
+  "correlation_with_rating": {
+    "approx_cost": 0.3279,
+    "votes": 0.3973,
+    "log_votes": 0.5845,
+    "cuisine_count": 0.1416,
+    "rest_type_count": 0.0941,
+    "online_order_bin": 0.0672,
+    "book_table_bin": 0.3738
+  }
+}

@@ -1,0 +1,18 @@
+column,dtype,missing_count,missing_pct,unique_values
+dish_liked,object,28078,54.29,5271
+rate,object,7775,15.03,64
+phone,object,1208,2.34,14926
+approx_cost(for two people),object,346,0.67,70
+rest_type,object,227,0.44,93
+cuisines,object,45,0.09,2723
+location,object,21,0.04,93
+listed_in(type),object,0,0.0,7
+menu_item,object,0,0.0,9098
+reviews_list,object,0,0.0,22513
+url,object,0,0.0,51717
+address,object,0,0.0,11495
+votes,int64,0,0.0,2328
+book_table,object,0,0.0,2
+online_order,object,0,0.0,2
+name,object,0,0.0,8792
+listed_in(city),object,0,0.0,30

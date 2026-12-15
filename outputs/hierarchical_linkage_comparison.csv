@@ -1,0 +1,5 @@
+Linkage_Method,Clusters,Cophenetic_Correlation,Silhouette_Score
+Single,4,0.7599,0.4622
+Complete,4,0.6354,0.2299
+Average,4,0.836,0.4016
+Centroid,4,0.8356,0.455

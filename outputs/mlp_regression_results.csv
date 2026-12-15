@@ -1,0 +1,2 @@
+Model,Train_R2,MAE,MSE,RMSE,R2
+"MLP Regressor (64, 32)",0.5394,0.246,0.1123,0.3351,0.4039

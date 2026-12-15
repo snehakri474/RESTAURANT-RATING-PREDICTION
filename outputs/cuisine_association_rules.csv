@@ -1,0 +1,23 @@
+antecedents,consequents,support,confidence,lift,conviction
+Ice Cream,Desserts,0.0397,0.7618,5.7578,3.6422
+Bakery,Desserts,0.0442,0.752,5.6837,3.4982
+Andhra,Biryani,0.033,0.6006,3.6374,2.0901
+Burger,Fast Food,0.0311,0.5918,2.7111,1.9152
+Mughlai,North Indian,0.042,0.8726,1.7083,3.8402
+"Chinese, South Indian",North Indian,0.0995,0.863,1.6895,3.5716
+"North Indian, South Indian",Chinese,0.0995,0.7009,1.682,1.95
+"Biryani, Chinese",North Indian,0.0635,0.8501,1.6642,3.2635
+Beverages,Fast Food,0.0435,0.3599,1.6488,1.2213
+Seafood,Chinese,0.031,0.6667,1.6,1.75
+Chinese,North Indian,0.3373,0.8094,1.5846,2.5668
+North Indian,Chinese,0.3373,0.6603,1.5846,1.717
+South Indian,"Chinese, North Indian",0.0995,0.5204,1.5431,1.382
+South Indian,North Indian,0.142,0.7426,1.4537,1.9004
+South Indian,Chinese,0.1153,0.603,1.4473,1.4695
+"Chinese, Continental",North Indian,0.032,0.7385,1.4458,1.8708
+Biryani,North Indian,0.118,0.7149,1.3996,1.7162
+Andhra,North Indian,0.0374,0.6816,1.3343,1.5362
+Seafood,North Indian,0.0316,0.6799,1.331,1.5281
+"Biryani, North Indian",Chinese,0.0635,0.5377,1.2904,1.2617
+"Continental, North Indian",Chinese,0.032,0.511,1.2264,1.1929
+Biryani,"Chinese, North Indian",0.0635,0.3844,1.1397,1.0766
