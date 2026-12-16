@@ -26,10 +26,37 @@ from src.config import CLEANED_DATA_PATH, OUTPUTS_DIR, RATING_CLASSES
 FIGURES_DIR = OUTPUTS_DIR / "figures"
 
 CATEGORY_COLORS = {
-    "Low Rated": "#E74C3C",
-    "Average Rated": "#F39C12",
-    "Highly Rated": "#27AE60",
+    "Low Rated": "#EF4444",
+    "Average Rated": "#F59E0B",
+    "Highly Rated": "#10B981",
 }
+
+PRICE_TIER_ORDER = [
+    "Budget (<=300)",
+    "Mid-Range (301-700)",
+    "Upper-Mid (701-1200)",
+    "Luxury (>1200)",
+]
+
+
+def add_price_tier(df: pd.DataFrame) -> pd.DataFrame:
+    """Attach an ordered price category column based on approx_cost."""
+    out = df.copy()
+    bins = [0, 300, 700, 1200, float("inf")]
+    out["price_tier"] = pd.cut(out["approx_cost"], bins=bins, labels=PRICE_TIER_ORDER)
+    return out
+
+
+def _style_plotly(fig: go.Figure, height: int = 380) -> go.Figure:
+    """Apply consistent SaaS analytics chart styling."""
+    fig.update_layout(
+        template="plotly_white",
+        height=height,
+        margin=dict(l=20, r=20, t=48, b=24),
+        font=dict(family="Inter, Segoe UI, sans-serif", size=12, color="#0F172A"),
+        title_font=dict(size=15, color="#0F172A"),
+    )
+    return fig
 
 
 def load_cleaned_data(filepath: Path = CLEANED_DATA_PATH) -> pd.DataFrame:
@@ -112,11 +139,11 @@ def plot_rating_histogram_plotly(df: pd.DataFrame) -> go.Figure:
         nbins=32,
         category_orders={"rating_category": RATING_CLASSES},
         color_discrete_map=CATEGORY_COLORS,
-        title="Distribution of Restaurant Aggregate Ratings",
-        labels={"rating": "Aggregate Rating (1.8 - 4.9)", "count": "Number of Restaurants"},
+        title="Rating Distribution",
+        labels={"rating": "Aggregate Rating", "count": "Restaurants"},
     )
-    fig.update_layout(bargap=0.08, legend_title_text="Rating Category")
-    return fig
+    fig.update_layout(bargap=0.08, legend_title_text="Category")
+    return _style_plotly(fig)
 
 
 def plot_rating_counts_plotly(df: pd.DataFrame) -> go.Figure:
@@ -133,11 +160,11 @@ def plot_rating_counts_plotly(df: pd.DataFrame) -> go.Figure:
         color="rating_category",
         category_orders={"rating_category": RATING_CLASSES},
         color_discrete_map=CATEGORY_COLORS,
-        title="Restaurant Count by Exact Rating Score",
-        labels={"rating": "Rating Score", "count": "Restaurant Count"},
+        title="Restaurant Count by Rating Score",
+        labels={"rating": "Rating", "count": "Restaurants"},
     )
-    fig.update_layout(legend_title_text="Rating Category")
-    return fig
+    fig.update_layout(legend_title_text="Category")
+    return _style_plotly(fig)
 
 
 def plot_scatter_feature_vs_rating_plotly(
@@ -148,7 +175,9 @@ def plot_scatter_feature_vs_rating_plotly(
     log_x: bool = False,
 ) -> go.Figure:
     """Reusable scatter plot of a numeric feature against rating."""
-    plot_df = df.sample(n=min(3000, len(df)), random_state=42)
+    plot_df = df.sample(n=min(3000, len(df)), random_state=42) if len(df) > 0 else df
+    if log_x and len(plot_df) > 0:
+        plot_df = plot_df[plot_df[x_col] > 0]
     fig = px.scatter(
         plot_df,
         x=x_col,
@@ -156,14 +185,14 @@ def plot_scatter_feature_vs_rating_plotly(
         color="rating_category",
         category_orders={"rating_category": RATING_CLASSES},
         color_discrete_map=CATEGORY_COLORS,
-        opacity=0.65,
+        opacity=0.62,
         log_x=log_x,
         hover_data=["name", "city", "primary_cuisine", "approx_cost", "votes"],
         title=title,
-        labels={x_col: x_label, "rating": "Aggregate Rating"},
+        labels={x_col: x_label, "rating": "Rating"},
     )
-    fig.update_layout(legend_title_text="Rating Category")
-    return fig
+    fig.update_layout(legend_title_text="Category")
+    return _style_plotly(fig)
 
 
 def plot_top_group_bar_plotly(
@@ -188,17 +217,92 @@ def plot_top_group_bar_plotly(
         y=group_col,
         color="avg_rating",
         orientation="h",
-        color_continuous_scale="Tealgrn",
+        color_continuous_scale="Teal",
         text="avg_rating",
         title=title,
         labels={
-            "count": "Number of Restaurants",
+            "count": "Restaurants",
             group_col: group_label,
             "avg_rating": "Avg Rating",
         },
     )
-    fig.update_traces(texttemplate="★ %{text}", textposition="outside")
-    return fig
+    fig.update_traces(texttemplate="%{text:.2f}", textposition="outside")
+    return _style_plotly(fig, height=400)
+
+
+def plot_top_rated_cuisines_plotly(
+    df: pd.DataFrame, min_count: int = 20, top_n: int = 12
+) -> go.Figure:
+    """Top-rated cuisines filtered by minimum sample count to avoid single-outlier noise."""
+    grouped = (
+        df.groupby("primary_cuisine", as_index=False)
+        .agg(count=("rating", "count"), avg_rating=("rating", "mean"), avg_cost=("approx_cost", "mean"))
+    )
+    filtered = grouped[grouped["count"] >= min_count]
+    if filtered.empty:
+        filtered = grouped
+    top_df = (
+        filtered.sort_values(by="avg_rating", ascending=False)
+        .head(top_n)
+        .sort_values(by="avg_rating", ascending=True)
+    )
+    top_df["avg_rating"] = top_df["avg_rating"].round(2)
+    top_df["avg_cost"] = top_df["avg_cost"].round(0)
+    fig = px.bar(
+        top_df,
+        x="avg_rating",
+        y="primary_cuisine",
+        orientation="h",
+        color="avg_rating",
+        color_continuous_scale="Blues",
+        text="avg_rating",
+        hover_data=["count", "avg_cost"],
+        title=f"Top-Rated Cuisines (min {min_count} restaurants)",
+        labels={"avg_rating": "Average Rating", "primary_cuisine": "Cuisine"},
+    )
+    fig.update_traces(texttemplate="%{text:.2f}", textposition="outside")
+    fig.update_xaxes(range=[3.0, 4.6])
+    return _style_plotly(fig, height=400)
+
+
+def plot_city_rating_distribution_plotly(df: pd.DataFrame, top_n: int = 12) -> go.Figure:
+    """Box plot comparing restaurant rating distributions across top city zones."""
+    top_cities = df["city"].value_counts().head(top_n).index.tolist()
+    sub = df[df["city"].isin(top_cities)]
+    order = (
+        sub.groupby("city")["rating"]
+        .median()
+        .sort_values(ascending=False)
+        .index.tolist()
+    )
+    fig = px.box(
+        sub,
+        x="city",
+        y="rating",
+        color="city",
+        category_orders={"city": order},
+        title=f"Rating Distribution Across Top {len(top_cities)} City Zones",
+        labels={"city": "City Zone", "rating": "Rating"},
+    )
+    fig.update_layout(showlegend=False, xaxis_tickangle=-30)
+    return _style_plotly(fig, height=400)
+
+
+def plot_price_category_rating_plotly(df: pd.DataFrame) -> go.Figure:
+    """Violin/box comparison of rating distribution across price tiers."""
+    tiered = add_price_tier(df)
+    fig = px.box(
+        tiered,
+        x="price_tier",
+        y="rating",
+        color="price_tier",
+        category_orders={"price_tier": PRICE_TIER_ORDER},
+        color_discrete_sequence=["#94A3B8", "#38BDF8", "#2563EB", "#1E3A8A"],
+        title="Rating Distribution Across Price Categories",
+        labels={"price_tier": "Price Category (Cost for Two INR)", "rating": "Rating"},
+    )
+    fig.update_layout(showlegend=False)
+    return _style_plotly(fig)
 
 
 def plot_correlation_heatmap_plotly(df: pd.DataFrame) -> go.Figure:
@@ -220,9 +324,9 @@ def plot_correlation_heatmap_plotly(df: pd.DataFrame) -> go.Figure:
         color_continuous_scale="RdBu_r",
         zmin=-1,
         zmax=1,
-        title="Feature Correlation Heatmap (Pearson Correlation)",
+        title="Numeric Feature Correlation Matrix",
     )
-    return fig
+    return _style_plotly(fig, height=420)
 
 
 def plot_missing_values_plotly(missing_df: pd.DataFrame) -> go.Figure:
@@ -238,11 +342,11 @@ def plot_missing_values_plotly(missing_df: pd.DataFrame) -> go.Figure:
         text="missing_count",
         color="missing_pct",
         color_continuous_scale="OrRd",
-        title="Missing Values in Raw Zomato Dataset",
-        labels={"missing_pct": "Missing Percentage (%)", "column": "Column Name"},
+        title="Missing Values in Raw Dataset",
+        labels={"missing_pct": "Missing (%)", "column": "Column"},
     )
     fig.update_traces(texttemplate="%{text:,} rows", textposition="outside")
-    return fig
+    return _style_plotly(fig)
 
 
 # ---------------------------------------------------------------------------

@@ -1,6 +1,7 @@
 # Restaurant Rating Prediction Using Machine Learning
 
-**Academic Predictive Analytics & Machine Learning Project**  
+**End-to-End Predictive Analytics & Machine Learning Application**  
+**Live App:** https://restaurant-rating-prediction-statypkdmm7nnsaue9utmg.streamlit.app/  
 **Dataset:** Zomato Bangalore Restaurants Dataset (`51,717` raw records -> `9,507` unique rated restaurants)  
 **Tech Stack:** Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, SciPy, Statsmodels, mlxtend, Streamlit, Plotly, Joblib
 
@@ -90,6 +91,7 @@ Prior studies on Zomato and Yelp restaurant datasets demonstrate that popularity
 
 ```text
 restaurant-rating-prediction/
+├── .streamlit/config.toml              # Light SaaS dashboard theme & headless config
 ├── dataset/restaurant_data.csv         # Raw Zomato dataset
 ├── notebooks/exploratory_analysis.ipynb
 ├── models/                             # Joblib-persisted preprocessor & trained models
@@ -106,8 +108,8 @@ restaurant-rating-prediction/
 │   ├── ensemble_learning.py
 │   └── prediction.py
 ├── dashboard/
-│   ├── app.py                          # 7-page Streamlit interactive application
-│   └── components.py                   # Reusable UI cards, forms, and Plotly helpers
+│   ├── app.py                          # 7-page interactive SaaS dashboard (Overview, Exploration, Prediction, Classification, Insights, Patterns, Performance)
+│   └── components.py                   # Reusable UI cards, gauge/residual plots, forms, and cached loaders
 ├── outputs/                            # Evaluation CSVs, JSON summaries, static plots
 ├── run_pipeline.py                     # End-to-end pipeline runner
 ├── requirements.txt
